@@ -1,0 +1,8 @@
+title: Бот-каталог книг
+description: Telegram-бот, который находит книгу по цитате
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false
